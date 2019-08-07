@@ -1,3 +1,3 @@
-![gridion](https://nanoporetech.com/sites/default/files/s3/gridion-product2.png)
+![gridion](pictures/gridionx5.png)
 ## GridION_yeast_cDNA-seq
 
