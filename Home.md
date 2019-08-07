@@ -1,1 +1,1 @@
-# [see](https://github.com/Nucleomics-VIB/nanopore-tools_wiki)
+# [this page has moved](https://github.com/Nucleomics-VIB/nanopore-tools_wiki)
